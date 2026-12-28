@@ -1,5 +1,5 @@
-// The colors of the map: pale towns, one green, yellow sand, white streets, cream highways, light blue houses and three
-// blues for the water.
+// The colors of the map, after the radar of the original game: dark green land, tan desert, black roads, white houses
+// and slate blue water.
 
 #pragma once
 
@@ -55,51 +55,51 @@ namespace parallax::sa::baker
 
     namespace palette
     {
-        inline constexpr Color kShallow = Hex(0x78CDEE);
-        inline constexpr Color kMiddle = Hex(0x56B8DF);
-        inline constexpr Color kDeep = Hex(0x3F9FC8);
-        inline constexpr Color kAbyss = Hex(0x3893BB); // far from the land
+        inline constexpr Color kShallow = Hex(0x99AABB);
+        inline constexpr Color kMiddle = Hex(0x879BB1);
+        inline constexpr Color kDeep = Hex(0x6F89A9);
+        inline constexpr Color kAbyss = Hex(0x6F89A9); // far from the land
 
         // The land, in the order of Zone.
         inline constexpr Color kZones[] = {
-            Hex(0xC8CAD5), // city
-            Hex(0xD6D8E1), // lot
-            Hex(0xB4B5BF), // yard
-            Hex(0x93C49B), // green
-            Hex(0x8ABD93), // forest
-            Hex(0xC9CD9A), // dry
-            Hex(0xEAD4A6), // desert
-            Hex(0xF7E7BB), // sand
-            Hex(0xDFCBA4), // earth
-            Hex(0xC2B9AD), // rock
-            Hex(0xD8AE8E), // red rock
-            Hex(0xDFD692), // field
+            Hex(0x8A8C8A), // city
+            Hex(0xA7A5A5), // lot
+            Hex(0x707170), // yard
+            Hex(0x73997B), // green
+            Hex(0x5F7D65), // forest
+            Hex(0x91896D), // dry
+            Hex(0xD2C298), // desert
+            Hex(0xCEC394), // sand
+            Hex(0x948A6B), // earth
+            Hex(0x9C9A94), // rock
+            Hex(0x91886B), // red rock
+            Hex(0xB1B07B), // field
         };
 
-        inline constexpr Color kLake = Hex(0x62BFE4);
-        inline constexpr Color kDeck = Hex(0xC8CAD5);
-        inline constexpr Color kRoad = Hex(0xF3F2F9);
-        inline constexpr Color kLane = Hex(0xC6C8D6);
-        inline constexpr Color kHighway = Hex(0xFBF0CD);
-        inline constexpr Color kHighwayEdge = Hex(0xE6CD8B);
-        inline constexpr Color kStripe = Hex(0xECD18A);
-        inline constexpr Color kDirtRoad = Hex(0xE8D6AB);
-        inline constexpr Color kDirtRoadOnSand = Hex(0xD3B680);
-        inline constexpr Color kRail = Hex(0x8D8C96);
-        inline constexpr Color kSleepers = Hex(0xCFD0D9);
+        inline constexpr Color kLake = Hex(0x879BB1);
+        inline constexpr Color kDeck = Hex(0x707170);
+        inline constexpr Color kRoad = Hex(0x0A0A0A);
+        inline constexpr Color kLane = Hex(0x2E2E2E);
+        inline constexpr Color kHighway = Hex(0x000000);
+        inline constexpr Color kHighwayEdge = Hex(0x000000);
+        inline constexpr Color kStripe = Hex(0x1E1E1E);
+        inline constexpr Color kDirtRoad = Hex(0x5A5139);
+        inline constexpr Color kDirtRoadOnSand = Hex(0x6E603F);
+        inline constexpr Color kRail = Hex(0xE0DC90);
+        inline constexpr Color kSleepers = Hex(0x8A8450);
 
-        inline constexpr Paint kHouse{Hex(0x8EA3CB), Hex(0xBCCBE8)};
-        inline constexpr Paint kHouseWithDoor{Hex(0x7592CF), Hex(0x9CB7EC)};
-        inline constexpr Paint kConcrete{Hex(0xA6ABBA), Hex(0xCFD2DC)};
-        inline constexpr Paint kSteel{Hex(0x94A1B8), Hex(0xB7C1D3)};
-        inline constexpr Paint kBars{Hex(0x8393AE), Hex(0xB3BFD4)};
-        inline constexpr Paint kWood{Hex(0xAB8D6B), Hex(0xCFB08A)};
+        inline constexpr Paint kHouse{Hex(0x9A9A9A), Hex(0xFFFFFF)};
+        inline constexpr Paint kHouseWithDoor{Hex(0x8A8A8A), Hex(0xEDEDED)};
+        inline constexpr Paint kConcrete{Hex(0x8F8F8F), Hex(0xDBDBDB)};
+        inline constexpr Paint kSteel{Hex(0x707170), Hex(0xA5A2A5)};
+        inline constexpr Paint kBars{Hex(0x6B696B), Hex(0x949494)};
+        inline constexpr Paint kWood{Hex(0x6B5A43), Hex(0x948A6B)};
 
-        // The countryside has red, orange and cream roofs, and gray ones on sheds and factories.
-        inline constexpr Paint kRural[] = {{Hex(0xA8605A), Hex(0xD07A70)},
-                                           {Hex(0xB98A6C), Hex(0xE0AE88)},
-                                           {Hex(0xC4BFB4), Hex(0xF0EBDD)},
-                                           {Hex(0x8B8EA3), Hex(0xB4B6C6)}};
-        inline constexpr Paint kRuralWithDoor{Hex(0x9C4640), Hex(0xC4584F)};
+        // The countryside has white and gray roofs, like the towns.
+        inline constexpr Paint kRural[] = {{Hex(0xACACAC), Hex(0xF4F4F4)},
+                                           {Hex(0x9A9A9A), Hex(0xDBDBDB)},
+                                           {Hex(0x8A8A8A), Hex(0xCED4D6)},
+                                           {Hex(0x737373), Hex(0xA7A5A5)}};
+        inline constexpr Paint kRuralWithDoor{Hex(0x8A8A8A), Hex(0xEDEDED)};
     }
 }

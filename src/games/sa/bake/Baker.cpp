@@ -40,7 +40,7 @@ namespace parallax::sa::baker
     namespace
     {
         // Goes up whenever the same game files give another map.
-        constexpr std::uint64_t kBakerVersion = 2;
+        constexpr std::uint64_t kBakerVersion = 3;
 
         // Tells the log how long every step took.
         class Steps
